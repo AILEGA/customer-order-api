@@ -1,0 +1,13 @@
+{
+  "main": "customer-order-api-openapi-3.0.3.json",
+  "name": "Customer Order Management API",
+  "groupId": "70b1fa70-c420-4973-a290-41790c4c0324",
+  "assetId": "customer-order-api",
+  "version": "1.0.0",
+  "classifier": "oas",
+  "tags": [],
+  "descriptorVersion": "1.0.0",
+  "organizationId": "70b1fa70-c420-4973-a290-41790c4c0324",
+  "apiVersion": "v1",
+  "originalFormatVersion": "3.0"
+}
